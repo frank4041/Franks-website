@@ -1335,6 +1335,25 @@
                     </div>
                 </article>
 
+                <!-- Project: PS2 Characters -->
+                <article class="group hover-trigger tilt-card-wrapper cursor-pointer relative aspect-[4/5] rounded-3xl overflow-hidden bg-stone-800 mb-8 break-inside-avoid" onclick="openProject('project-ps2-characters')">
+                    <div class="tilt-card w-full h-full">
+                        <div class="tilt-content w-full h-full relative">
+                            <img src="assets/ps2-characters/suit-front.png" alt="PS2-style character in a white suit" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                            <div class="absolute top-4 right-4 w-9 h-9 rounded-full bg-white/90 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                                <svg class="w-4 h-4 text-black" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                            </div>
+                            <div class="absolute bottom-0 left-0 w-full p-6 md:p-8 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex flex-col justify-end">
+                                <span class="text-stone-200 text-[10px] md:text-xs font-bold uppercase tracking-widest mb-1 opacity-0 group-hover:opacity-100 transform translate-y-2 group-hover:translate-y-0 transition-all duration-300 delay-75">Character Creation</span>
+                                <div class="flex justify-between items-end">
+                                    <h3 class="font-display text-xl md:text-2xl font-bold text-white">PS2 Characters</h3>
+                                    <span class="text-white/50 text-xs font-mono">View</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
             </div>
         </div>
     </main>
@@ -2042,6 +2061,76 @@
                     </div>
                 </div>
                 <div class="rounded-2xl overflow-hidden bg-stone-800 cursor-pointer hover-trigger" onclick="openLightbox('assets/blue-character/wireframe.png','image')"><img src="assets/blue-character/wireframe.png" alt="Wireframe view" loading="lazy" class="w-full h-auto block"></div>
+            </section>
+
+            <button onclick="openProject('work-character')" class="hover-trigger flex items-center gap-2 text-sm font-medium text-muted hover:text-accent transition-colors">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 17l-5-5m0 0l5-5m-5 5h12"></path></svg>
+                Back to Character Creation
+            </button>
+        </div>
+    </main>
+
+    <!-- ================= PAGE: PROJECT - PS2 CHARACTERS ================= -->
+    <main id="project-ps2-characters" class="page-section min-h-screen pt-32 px-6 md:px-10 pb-24">
+        <div class="max-w-5xl mx-auto">
+
+            <button onclick="openProject('work-character')" class="hover-trigger flex items-center gap-2 text-sm font-medium text-muted hover:text-accent transition-colors mb-10">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 17l-5-5m0 0l5-5m-5 5h12"></path></svg>
+                Back to Character Creation
+            </button>
+
+            <span class="text-accent text-xs font-bold uppercase tracking-widest mb-4 block">Character Creation</span>
+            <h1 class="font-display text-5xl md:text-7xl font-bold leading-[0.95] mb-10 hover-trigger">PS2 Characters</h1>
+
+            <div class="w-full rounded-3xl overflow-hidden bg-stone-800 mb-24 cursor-pointer hover-trigger" onclick="openLightbox('assets/ps2-characters/suit-closeup.png','image')">
+                <img src="assets/ps2-characters/suit-closeup.png" alt="PS2-style character in a white suit, close-up" class="w-full h-auto block">
+            </div>
+
+            <!-- 01 Overview -->
+            <section class="mb-24">
+                <div class="grid md:grid-cols-12 gap-8 mb-10">
+                    <div class="md:col-span-4">
+                        <span class="font-mono text-xs text-stone-400 uppercase tracking-widest">01</span>
+                        <h2 class="font-display text-3xl font-bold mt-2">Overview</h2>
+                    </div>
+                    <div class="md:col-span-8">
+                        <p class="text-lg text-muted leading-relaxed">Characters modelled in Blender in a PS2-era style.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 02 The Suit -->
+            <section class="mb-24">
+                <div class="grid md:grid-cols-12 gap-8 mb-10">
+                    <div class="md:col-span-4">
+                        <span class="font-mono text-xs text-stone-400 uppercase tracking-widest">02</span>
+                        <h2 class="font-display text-3xl font-bold mt-2">White Suit</h2>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 items-start mb-4">
+                    <div class="rounded-2xl overflow-hidden bg-stone-800 cursor-pointer hover-trigger" onclick="openLightbox('assets/ps2-characters/suit-front.png','image')"><img src="assets/ps2-characters/suit-front.png" alt="White suit character, front view" loading="lazy" class="w-full h-auto block"></div>
+                    <div class="rounded-2xl overflow-hidden bg-stone-800 cursor-pointer hover-trigger" onclick="openLightbox('assets/ps2-characters/suit-three-quarter.png','image')"><img src="assets/ps2-characters/suit-three-quarter.png" alt="White suit character, three-quarter view" loading="lazy" class="w-full h-auto block"></div>
+                    <div class="rounded-2xl overflow-hidden bg-stone-800 cursor-pointer hover-trigger" onclick="openLightbox('assets/ps2-characters/suit-front-alt.png','image')"><img src="assets/ps2-characters/suit-front-alt.png" alt="White suit character, upper body" loading="lazy" class="w-full h-auto block"></div>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 items-start">
+                    <div class="rounded-2xl overflow-hidden bg-stone-800 cursor-pointer hover-trigger" onclick="openLightbox('assets/ps2-characters/suit-tie-detail.png','image')"><img src="assets/ps2-characters/suit-tie-detail.png" alt="Tie and lapel texture detail" loading="lazy" class="w-full h-auto block"></div>
+                    <div class="rounded-2xl overflow-hidden bg-stone-800 cursor-pointer hover-trigger" onclick="openLightbox('assets/ps2-characters/suit-clay-front.png','image')"><img src="assets/ps2-characters/suit-clay-front.png" alt="Suit model before texturing, front" loading="lazy" class="w-full h-auto block"></div>
+                    <div class="rounded-2xl overflow-hidden bg-stone-800 cursor-pointer hover-trigger" onclick="openLightbox('assets/ps2-characters/suit-clay-angle.png','image')"><img src="assets/ps2-characters/suit-clay-angle.png" alt="Suit model before texturing, angle" loading="lazy" class="w-full h-auto block"></div>
+                </div>
+            </section>
+
+            <!-- 03 Glasses -->
+            <section class="mb-24">
+                <div class="grid md:grid-cols-12 gap-8 mb-10">
+                    <div class="md:col-span-4">
+                        <span class="font-mono text-xs text-stone-400 uppercase tracking-widest">03</span>
+                        <h2 class="font-display text-3xl font-bold mt-2">Glasses</h2>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 items-start">
+                    <div class="rounded-2xl overflow-hidden bg-stone-800 cursor-pointer hover-trigger" onclick="openLightbox('assets/ps2-characters/girl-front.png','image')"><img src="assets/ps2-characters/girl-front.png" alt="Character with glasses, full body" loading="lazy" class="w-full h-auto block"></div>
+                    <div class="rounded-2xl overflow-hidden bg-stone-800 cursor-pointer hover-trigger" onclick="openLightbox('assets/ps2-characters/girl-face.png','image')"><img src="assets/ps2-characters/girl-face.png" alt="Character with glasses, face close-up" loading="lazy" class="w-full h-auto block"></div>
+                </div>
             </section>
 
             <button onclick="openProject('work-character')" class="hover-trigger flex items-center gap-2 text-sm font-medium text-muted hover:text-accent transition-colors">
