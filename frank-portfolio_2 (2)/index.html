@@ -3243,12 +3243,27 @@
                     ref: makeReference(),
                     metadata: {
                         custom_fields: [
-                            { display_name: 'Product', variable_name: 'product', value: product.name }
+                            { display_name: 'Product', variable_name: 'product', value: product.name },
+                            { display_name: 'Product ID', variable_name: 'product_id', value: product.id }
                         ]
                     },
                     onSuccess: (tx) => {
-                        document.getElementById('checkout-success-note').textContent = product.afterPurchase;
-                        document.getElementById('checkout-ref').textContent = (tx && (tx.reference || tx.trxref)) || '';
+                        const ref = (tx && (tx.reference || tx.trxref)) || '';
+                        const note = document.getElementById('checkout-success-note');
+                        note.textContent = 'Payment received. Preparing your download...';
+                        document.getElementById('checkout-ref').textContent = ref;
+                        // The server checks the payment with Paystack before releasing the file.
+                        const tryVerify = (left) => fetch('/api/paystack-verify?reference=' + encodeURIComponent(ref))
+                            .then((r) => r.json().then((d) => ({ ok: r.ok, d })))
+                            .then(({ ok, d }) => {
+                                if (ok && d.url) {
+                                    note.innerHTML = 'Thank you! <a class="underline font-semibold text-accent" href="' + d.url + '">Download ' + esc(product.name) + '</a>. The link works for 48 hours; keep your reference below.';
+                                    window.location.href = d.url;
+                                } else if (left > 0) setTimeout(() => tryVerify(left - 1), 2000);
+                                else note.textContent = 'Payment received, but we could not confirm it automatically. Email us with the reference below and we will send your file.';
+                            })
+                            .catch(() => left > 0 ? setTimeout(() => tryVerify(left - 1), 2000) : (note.textContent = 'Payment received. Email us with the reference below and we will send your file.'));
+                        tryVerify(4);
                         form.classList.add('hidden');
                         successEl.classList.remove('hidden');
                     },
