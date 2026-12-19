@@ -2438,10 +2438,79 @@
                 <div class="h-[1px] flex-grow bg-stone-300"></div>
             </div>
 
-            <p class="max-w-2xl text-lg text-muted leading-relaxed mb-16">Things I've made that you can own. Checkout is handled securely by Paystack, so card, bank transfer and USSD all work.</p>
+            <p class="max-w-2xl text-lg text-muted leading-relaxed mb-16">Tools I've made for my own work, and the notes that go with them.</p>
 
             <!-- Products are rendered from the MARKETPLACE config in the script at the bottom of this file -->
             <div id="marketplace-products" class="space-y-10"></div>
+        </div>
+    </main>
+
+    <!-- ================= PAGE: RESOURCE - STUDIO FIELDS ================= -->
+    <main id="resource-studio-fields" class="page-section min-h-screen pt-32 px-6 md:px-10 pb-24">
+        <div class="max-w-5xl mx-auto">
+
+            <button onclick="navigateTo('marketplace')" class="hover-trigger flex items-center gap-2 text-sm font-medium text-muted hover:text-accent transition-colors mb-10">← Back to Resources</button>
+
+            <h1 class="font-display text-5xl md:text-7xl font-bold leading-[0.95] mb-6">Studio Fields</h1>
+            <p class="max-w-2xl text-xl text-muted leading-relaxed mb-8">A motion graphics add-on for Blender. Clone things, push them around, and keep every step editable.</p>
+            <a href="/studio-fields/" class="hover-trigger inline-flex items-center gap-3 px-8 py-4 rounded-full bg-text text-white font-semibold hover:bg-accent transition-colors mb-14">Read the documentation <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"></path></svg></a>
+
+            <div class="aspect-video w-full rounded-3xl overflow-hidden bg-stone-200 mb-24">
+                <video src="studio-fields/media/show_material_transition.mp4" class="w-full h-full object-cover" muted loop playsinline preload="metadata" aria-label="A wave of slabs lifts under a passing ball and turns from white to green"></video>
+            </div>
+
+            <section class="mb-24 grid md:grid-cols-12 gap-8">
+                <h2 class="md:col-span-4 font-display text-3xl font-bold">What it does</h2>
+                <div class="md:col-span-8 space-y-5 text-lg text-muted leading-relaxed">
+                    <p>You make copies of an object, then decide where things happen to them. A Field is a shape you place in the scene. Whatever it touches can move, bend, change material, inflate or fall apart.</p>
+                    <p>There are cloners, effectors, deformers, soft bodies, cloth and a particle system. They all read the same Fields, so one sweep across the scene can drive several of them at once.</p>
+                    <p>Underneath, it's all Geometry Nodes. Studio Fields builds the node trees for you and leaves your original mesh alone.</p>
+                </div>
+            </section>
+
+            <section class="mb-24">
+                <h2 class="font-display text-3xl font-bold mb-10">Made with it</h2>
+                <div class="grid sm:grid-cols-2 gap-x-6 gap-y-10">
+                    <a href="/studio-fields/#dynamics" class="hover-trigger group block">
+                        <div class="aspect-video rounded-2xl overflow-hidden bg-stone-200"><video src="studio-fields/media/show_toyheads.mp4" class="w-full h-full object-cover" muted loop playsinline preload="metadata" aria-hidden="true"></video></div>
+                        <h3 class="font-display text-xl font-bold mt-4 group-hover:text-accent transition-colors">Toy heads</h3>
+                        <p class="text-sm text-muted mt-1 leading-relaxed">A cloner with dynamics. They pop in, collide and settle into a pile.</p>
+                    </a>
+                    <a href="/studio-fields/#particles" class="hover-trigger group block">
+                        <div class="aspect-video rounded-2xl overflow-hidden bg-stone-200"><video src="studio-fields/media/show_can_bubbles.mp4" class="w-full h-full object-cover" muted loop playsinline preload="metadata" aria-hidden="true"></video></div>
+                        <h3 class="font-display text-xl font-bold mt-4 group-hover:text-accent transition-colors">Sinking can</h3>
+                        <p class="text-sm text-muted mt-1 leading-relaxed">Particles pushed by turbulence and wind.</p>
+                    </a>
+                    <a href="/studio-fields/#simulations" class="hover-trigger group block">
+                        <div class="aspect-video rounded-2xl overflow-hidden bg-stone-200"><video src="studio-fields/media/softbody_inflate.mp4" class="w-full h-full object-cover" muted loop playsinline preload="metadata" aria-hidden="true"></video></div>
+                        <h3 class="font-display text-xl font-bold mt-4 group-hover:text-accent transition-colors">SUP</h3>
+                        <p class="text-sm text-muted mt-1 leading-relaxed">A Field sweeps across and the letters inflate as it reaches them.</p>
+                    </a>
+                    <a href="/studio-fields/#posemorph" class="hover-trigger group block">
+                        <div class="aspect-video rounded-2xl overflow-hidden bg-stone-200"><video src="studio-fields/media/posemorph.mp4" class="w-full h-full object-cover" muted loop playsinline preload="metadata" aria-hidden="true"></video></div>
+                        <h3 class="font-display text-xl font-bold mt-4 group-hover:text-accent transition-colors">Zip</h3>
+                        <p class="text-sm text-muted mt-1 leading-relaxed">One shape key, opened along the mesh by a Field.</p>
+                    </a>
+                </div>
+            </section>
+
+            <section class="mb-24 grid md:grid-cols-12 gap-8">
+                <h2 class="md:col-span-4 font-display text-3xl font-bold">Where it is now</h2>
+                <div class="md:col-span-8 space-y-5 text-lg text-muted leading-relaxed">
+                    <p>The first builds were mostly cloners and a stack of layers. Curves came after that, then weight maps, then simulations. The particle system is the newest big piece, and it has already been through a few passes.</p>
+                    <p>A few months on, it's at version 0.17.1. It needs Blender 5.1 or later, and I'm still adding to it.</p>
+                </div>
+            </section>
+
+            <section class="rounded-3xl bg-surface border border-stone-200 p-8 md:p-12">
+                <h2 class="font-display text-3xl md:text-4xl font-bold">Documentation</h2>
+                <p class="max-w-2xl text-lg text-muted leading-relaxed mt-4">Every tool and setting, with clips of what each one does. If you're new, start with the quick start. It takes about five minutes.</p>
+                <div class="flex flex-wrap items-center gap-x-8 gap-y-4 mt-8">
+                    <a href="/studio-fields/" class="hover-trigger inline-flex items-center gap-3 px-8 py-4 rounded-full bg-text text-white font-semibold hover:bg-accent transition-colors">Open the documentation <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"></path></svg></a>
+                    <a href="/studio-fields/#quickstart" class="hover-trigger font-semibold underline underline-offset-4 hover:text-accent transition-colors">Quick start</a>
+                    <a href="/studio-fields/#install" class="hover-trigger font-semibold underline underline-offset-4 hover:text-accent transition-colors">Installing</a>
+                </div>
+            </section>
         </div>
     </main>
 
@@ -2812,7 +2881,7 @@
             navItems.forEach(btn => btn.classList.remove('active'));
             const navPageId = ['home', 'work', 'lab', 'about', 'marketplace'].includes(pageId)
                 ? pageId
-                : 'work';
+                : pageId.startsWith('resource-') ? 'marketplace' : 'work';
             const activeBtn = document.getElementById(`nav-${navPageId}`);
             if (activeBtn) {
                 activeBtn.classList.add('active');
@@ -3080,6 +3149,8 @@
         //    Never put your secret key (sk_...) in this file.
         //  - price is in normal currency units (4200 = ₦4,200 when currency is 'NGN'). It's converted to the
         //    smallest unit (cents/kobo) for Paystack.
+        //  - page: id of a page section to open when the card is clicked. Leave it out (and set price) to sell
+        //    through the Paystack checkout instead.
         //  - images: list of image paths. The first is the main image; extras show as clickable
         //    thumbnails (empty list = placeholder). Click the main image to enlarge it.
         //  - afterPurchase: what the buyer sees once payment succeeds.
@@ -3095,7 +3166,7 @@
                     tagline: 'Cinema 4D MoGraph, inside Blender.',
                     description: 'Studio Fields is an add-on for Blender users that brings parts of Cinema 4D\'s MoGraph into Blender.',
                     includes: [],
-                    price: 4200,
+                    page: 'resource-studio-fields', // opens this page instead of checkout; no price is shown
                     images: [
                         'assets/studio-fields/studio-fields-1.png',
                         'assets/studio-fields/studio-fields-2.png',
@@ -3123,10 +3194,10 @@
 
             // ---- Render products ----
             root.innerHTML = MARKETPLACE.products.map((p) => `
-                <article class="grid md:grid-cols-12 gap-8 items-stretch bg-surface border border-stone-200 rounded-3xl overflow-hidden">
+                <article ${p.page ? `data-page="${esc(p.page)}"` : ''} class="grid md:grid-cols-12 gap-8 items-stretch bg-surface border border-stone-200 rounded-3xl overflow-hidden">
                     ${(p.images && p.images.length)
                         ? `<div class="md:col-span-7 p-4 md:p-6 flex flex-col justify-center gap-3">
-                            <button type="button" data-zoom="${esc(p.id)}" class="hover-trigger block w-full aspect-video rounded-2xl overflow-hidden bg-stone-900 cursor-zoom-in" aria-label="Enlarge ${esc(p.name)} image">
+                            <button type="button" data-zoom="${esc(p.id)}" class="hover-trigger block w-full aspect-video rounded-2xl overflow-hidden bg-stone-900 cursor-zoom-in" aria-label="${p.page ? 'Open' : 'Enlarge'} ${esc(p.name)}">
                                 <img data-main="${esc(p.id)}" src="${esc(p.images[0])}" alt="${esc(p.name)} preview" class="w-full h-full object-cover">
                             </button>
                             ${p.images.length > 1 ? `<div class="grid grid-cols-3 gap-3">${p.images.map((src, i) => `
@@ -3141,10 +3212,12 @@
                         <p class="text-lg text-muted mt-3 leading-relaxed">${esc(p.tagline)}</p>
                         <p class="text-sm text-muted mt-4 leading-relaxed">${esc(p.description)}</p>
                         ${(p.includes && p.includes.length) ? `<ul class="mt-5 space-y-2 text-sm">${p.includes.map((i) => `<li class="flex items-start gap-3"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-accent shrink-0"></span><span>${esc(i)}</span></li>`).join('')}</ul>` : ''}
-                        <div class="flex items-center justify-between gap-4 mt-8 pt-6 border-t border-stone-300">
+                        ${p.page
+                            ? `<div class="mt-8 pt-6 border-t border-stone-300"><button type="button" class="hover-trigger px-8 py-4 rounded-full bg-text text-white font-semibold hover:bg-accent transition-colors">See ${esc(p.name)}</button></div>`
+                            : `<div class="flex items-center justify-between gap-4 mt-8 pt-6 border-t border-stone-300">
                             <span class="font-display text-3xl font-bold">${money(p.price)}</span>
                             <button type="button" data-buy="${esc(p.id)}" class="hover-trigger px-8 py-4 rounded-full bg-text text-white font-semibold hover:bg-accent transition-colors">Buy now</button>
-                        </div>
+                        </div>`}
                     </div>
                 </article>`).join('');
 
@@ -3160,6 +3233,11 @@
                         t.classList.toggle('ring-transparent', !on);
                         t.classList.toggle('opacity-70', !on);
                     });
+                    return;
+                }
+                const card = e.target.closest('[data-page]');
+                if (card) {
+                    openProject(card.getAttribute('data-page'));
                     return;
                 }
                 const zoom = e.target.closest('[data-zoom]');
@@ -3281,6 +3359,14 @@
         #lightbox { background: rgba(24, 22, 24, .86); }
         #lightbox > button { color: white; background: rgba(0,0,0,.35); border-radius: 50%; padding: .5rem; }
     </style>
+    <!-- Studio Fields clips play only while on screen -->
+    <script>
+    (() => {
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        const io = new IntersectionObserver((es) => es.forEach((e) => e.isIntersecting ? e.target.play().catch(() => {}) : e.target.pause()));
+        document.querySelectorAll('#resource-studio-fields video').forEach((v) => io.observe(v));
+    })();
+    </script>
     <!-- Flux previews only animate while visible; the full video is available on click. -->
     <script>
     (() => {
